@@ -1,9 +1,9 @@
 from dataclasses import dataclass, field
 from datetime import datetime, timezone
-from src.agents.risk import RiskAgent
-from src.config import TradingMode, ValidationCriteria, ValidationReport
-from src.exchange.mt5_client import Candle, MT5Client
-from src.strategy.sweep_reclaim import TradeSetup, detect_sweep_reclaim_m5
+from config import TradingMode, ValidationCriteria, ValidationReport
+from mt5_client import Candle, MT5Client
+from risk import RiskAgent
+from sweep_reclaim import TradeSetup, detect_sweep_reclaim_m5
 
 
 @dataclass

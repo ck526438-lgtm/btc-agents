@@ -11,7 +11,7 @@ Application desktop Windows (.exe) en français avec 6 agents de trading (Data, 
 ## Lancer en local (Windows)
 ```bash
 pip install -r requirements.txt
-python -m src.ui.app
+python app.py
 ```
 
 ## Lancer les tests

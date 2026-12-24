@@ -1,5 +1,5 @@
 from dataclasses import dataclass
-from src.config import RiskConfig, TradingMode, ValidationCriteria, ValidationReport
+from config import RiskConfig, TradingMode, ValidationCriteria, ValidationReport
 
 
 @dataclass

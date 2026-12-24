@@ -1,5 +1,5 @@
-from src.agents.risk import RiskAgent
-from src.config import TradingMode, ValidationReport
+from config import TradingMode, ValidationReport
+from risk import RiskAgent
 
 
 def test_reel_locked_by_default():

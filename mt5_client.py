@@ -1,6 +1,6 @@
 from dataclasses import dataclass
 from typing import Any
-from src.config import TradingMode, ValidationCriteria, ValidationReport
+from config import TradingMode, ValidationCriteria, ValidationReport
 
 try:
     import MetaTrader5 as mt5  # type: ignore

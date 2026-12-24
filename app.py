@@ -1,8 +1,8 @@
 import tkinter as tk
 from tkinter import ttk, messagebox
-from src.agents.pipeline import AgentsPipeline
-from src.config import TradingMode, ValidationReport
-from src.exchange.mt5_client import Candle, MT5Client
+from config import TradingMode, ValidationReport
+from mt5_client import Candle, MT5Client
+from pipeline import AgentsPipeline
 
 
 class BtcAgentsDesktopApp:
@@ -134,8 +134,7 @@ class BtcAgentsDesktopApp:
 
     def _append_log(self, line: str) -> None:
         self.log_text.config(state=tk.NORMAL)
-        self.log_text.insert(tk.END, line + "
-")
+        self.log_text.insert(tk.END, line + "\n")
         self.log_text.see(tk.END)
         self.log_text.config(state=tk.DISABLED)
 

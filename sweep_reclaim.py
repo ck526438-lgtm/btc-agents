@@ -1,5 +1,5 @@
 from dataclasses import dataclass
-from src.exchange.mt5_client import Candle
+from mt5_client import Candle
 
 
 @dataclass

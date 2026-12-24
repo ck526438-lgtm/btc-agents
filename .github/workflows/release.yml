@@ -32,8 +32,7 @@ jobs:
         run: pytest -q
 
       - name: Build executable (.exe)
-        run: |
-          pyinstaller --onefile --windowed --name btc-agents src/ui/app.py
+        run: pyinstaller --onefile --windowed --name btc-agents app.py
 
       - name: Publish GitHub Release
         if: startsWith(github.ref, 'refs/tags/v')
